@@ -36,7 +36,7 @@ jobs:
             libwayland-dev libxkbcommon-dev libx11-dev libx11-xcb-dev \
             libxcursor-dev libxrandr-dev libxi-dev libgl1-mesa-dev \
             desktop-file-utils
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@1.100.0
         with:
           components: clippy, rustfmt
       - run: cargo fmt --all --check
