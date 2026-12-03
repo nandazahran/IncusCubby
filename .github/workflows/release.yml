@@ -27,7 +27,7 @@ jobs:
       - name: Resolve version
         shell: bash
         run: echo "VERSION=$(sed -n 's/^version = \"\(.*\)\"/\1/p' Cargo.toml | head -n1)" >> "$GITHUB_ENV"
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@1.100.0
       - name: Install build dependencies
         run: |
           sudo apt-get update
